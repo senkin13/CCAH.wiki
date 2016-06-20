@@ -9,3 +9,52 @@ windows下进入cmd
 mac下进入terminal
 
 vagrant box add centos6 https://github.com/CommanderK5/packer-centos-template/releases/download/0.6.7/vagrant-centos-6.7.box
+
+vagrant init centos6
+
+## 使用定制的Vagrantfile
+# -*- mode: ruby -*-
+# vi: set ft=ruby :
+
+Vagrant.configure(2) do |config|
+  config.vm.define "hdp1" do |hdp1|
+    hdp1.vm.box = "centos6"
+    hdp1.vm.hostname = "hdp1"
+    hdp1.vm.network "private_network", ip: "192.168.1.1"
+    config.vm.provider "virtualbox" do |vb|
+      vb.memory = "3072"
+      vb.cpus = "1"
+    end
+  end
+
+  config.vm.define "hdp2" do |hdp2|
+    hdp2.vm.box = "centos6"
+    hdp2.vm.hostname = "hdp2"
+    hdp2.vm.network "private_network", ip: "192.168.1.2"
+    config.vm.provider "virtualbox" do |vb|
+      vb.memory = "3072"
+      vb.cpus = "1"
+    end
+  end  
+
+  config.vm.define "hdp3" do |hdp3|
+    hdp3.vm.box = "centos6"
+    hdp3.vm.hostname = "hdp3"
+    hdp3.vm.network "private_network", ip: "192.168.1.3"
+    config.vm.provider "virtualbox" do |vb|
+      vb.memory = "3072"
+      vb.cpus = "1"
+    end
+  end
+
+  config.vm.define "hdp4" do |hdp4|
+    hdp4.vm.box = "centos6"
+    hdp4.vm.hostname = "hdp4"
+    hdp4.vm.network "private_network", ip: "192.168.1.4"
+    config.vm.provider "virtualbox" do |vb|
+      vb.memory = "3072"
+      vb.cpus = "1"
+    end
+  end
+
+end
