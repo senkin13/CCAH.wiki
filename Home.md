@@ -8,12 +8,15 @@ windows下进入cmd
 
 mac下进入terminal
 
+进入工作目录
+cd work
+
 vagrant box add centos6 https://github.com/CommanderK5/packer-centos-template/releases/download/0.6.7/vagrant-centos-6.7.box
 
 vagrant init centos6
 
 ## 使用定制的Vagrantfile
-
+`adad`
 # -*- mode: ruby -*-
 # vi: set ft=ruby :
 
