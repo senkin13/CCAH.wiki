@@ -62,6 +62,7 @@ Vagrant.configure(2) do |config|
   end
 
 end
+```
 
 ## 启动vagrant
 vagrant up
