@@ -15,7 +15,7 @@ vagrant box add centos6 https://github.com/CommanderK5/packer-centos-template/re
 
 vagrant init centos6
 
-## 使用定制的Vagrantfile
+## 使用定制的Vagrantfile覆盖work下的文件
 `# -*- mode: ruby -*-`
 
 `# vi: set ft=ruby :`
@@ -62,3 +62,12 @@ Vagrant.configure(2) do |config|
   end
 
 end
+
+## 启动vagrant
+vagrant up
+
+## 停止vagrant
+vagrant halt
+
+## 销毁vagrant
+vagrant destroy
