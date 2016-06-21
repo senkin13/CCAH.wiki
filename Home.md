@@ -72,3 +72,5 @@ vagrant halt
 
 ## 销毁vagrant
 vagrant destroy
+
+## 操作系统基本设置
