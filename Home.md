@@ -9,12 +9,13 @@ windows下进入cmd
 mac下进入terminal
 
 进入工作目录
+```
 cd work
 
 vagrant box add centos6 https://github.com/CommanderK5/packer-centos-template/releases/download/0.6.7/vagrant-centos-6.7.box
 
 vagrant init centos6
-
+```
 ## 使用定制的Vagrantfile覆盖work下的文件
 `# -*- mode: ruby -*-`
 
@@ -74,3 +75,10 @@ vagrant halt
 vagrant destroy
 
 ## 操作系统基本设置
+mac: vagrant ssh hdp1
+
+windows: 使用teraterm或其他的终端工具ssh hdp1(192.168.1.1):2222
+
+```
+
+```
