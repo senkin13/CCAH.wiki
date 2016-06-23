@@ -110,3 +110,13 @@ service ntpd start
 192.168.1.2 hdp2
 192.168.1.3 hdp3
 ```
+### 安装集群管理工具ansible
+```
+yum install epel-release -y
+yum install ansible -y
+```
+### 更新yum后重启动
+```
+yum update
+shutdown -r now
+```
