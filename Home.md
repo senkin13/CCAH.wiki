@@ -79,7 +79,8 @@ mac: vagrant ssh hdp1
 
 windows: 使用teraterm或其他的终端工具ssh hdp1(192.168.1.1):2222
 
-```
 关闭iptables
-
+```
+service iptables stop
+chkconfig 
 ```
