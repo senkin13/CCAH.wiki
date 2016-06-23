@@ -82,5 +82,22 @@ windows: 使用teraterm或其他的终端工具ssh hdp1(192.168.1.1):2222
 ### 关闭iptables
 ```
 service iptables stop
-chkconfig 
+chkconfig iptables off
+```
+### 关闭selinux
+```
+sed -i 's/SELINUX=enforcing/SELINUX=disabled/g' /etc/selinux/config
+setenforce 0
+```
+### 同步时区时间
+```
+
+```
+### 添加hosts文件
+```
+/etc/hosts
+127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
+192.168.1.1 hdp1
+192.168.1.2 hdp2
+192.168.1.3 hdp3
 ```
