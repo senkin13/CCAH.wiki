@@ -89,8 +89,14 @@ chkconfig iptables off
 sed -i 's/SELINUX=enforcing/SELINUX=disabled/g' /etc/selinux/config
 setenforce 0
 ```
+### 字符编码统一
+```
+echo 'LANG="en_US.UTF-8"' > /etc/sysconfig/i18n 
+echo 'SYSFONT="latarcyrheb-sun16"' >> /etc/sysconfig/i18n
+```
 ### 同步时区时间
 ```
+yum -y install rsync
 rsync -a /usr/share/zoneinfo/Asia/Tokyo /etc/localtime
 yum install ntp -y
 ntpdate 0.centos.pool.ntp.org
