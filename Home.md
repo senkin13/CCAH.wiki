@@ -25,7 +25,7 @@ Vagrant.configure(2) do |config|
   config.vm.define "hdp1" do |hdp1|
     hdp1.vm.box = "centos6"
     hdp1.vm.hostname = "hdp1"
-    hdp1.vm.network "private_network", ip: "192.168.1.1"
+    hdp1.vm.network "private_network", ip: "192.168.2.1"
     config.vm.provider "virtualbox" do |vb|
       vb.memory = "3072"
       vb.cpus = "1"
@@ -35,7 +35,7 @@ Vagrant.configure(2) do |config|
   config.vm.define "hdp2" do |hdp2|
     hdp2.vm.box = "centos6"
     hdp2.vm.hostname = "hdp2"
-    hdp2.vm.network "private_network", ip: "192.168.1.2"
+    hdp2.vm.network "private_network", ip: "192.168.2.2"
     config.vm.provider "virtualbox" do |vb|
       vb.memory = "3072"
       vb.cpus = "1"
@@ -45,7 +45,7 @@ Vagrant.configure(2) do |config|
   config.vm.define "hdp3" do |hdp3|
     hdp3.vm.box = "centos6"
     hdp3.vm.hostname = "hdp3"
-    hdp3.vm.network "private_network", ip: "192.168.1.3"
+    hdp3.vm.network "private_network", ip: "192.168.2.3"
     config.vm.provider "virtualbox" do |vb|
       vb.memory = "3072"
       vb.cpus = "1"
@@ -55,7 +55,7 @@ Vagrant.configure(2) do |config|
   config.vm.define "hdp4" do |hdp4|
     hdp4.vm.box = "centos6"
     hdp4.vm.hostname = "hdp4"
-    hdp4.vm.network "private_network", ip: "192.168.1.4"
+    hdp4.vm.network "private_network", ip: "192.168.2.4"
     config.vm.provider "virtualbox" do |vb|
       vb.memory = "3072"
       vb.cpus = "1"
@@ -77,7 +77,7 @@ vagrant destroy
 ## 操作系统基本设置
 mac: vagrant ssh hdp1
 
-windows: 使用teraterm或其他的终端工具ssh hdp1(192.168.1.1):2222
+windows: 使用teraterm或其他的终端工具ssh hdp1(192.168.2.1):2222
 
 ### 关闭iptables
 ```
@@ -106,9 +106,10 @@ service ntpd start
 ```
 /etc/hosts
 127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
-192.168.1.1 hdp1
-192.168.1.2 hdp2
-192.168.1.3 hdp3
+192.168.2.1 hdp1
+192.168.2.2 hdp2
+192.168.2.3 hdp3
+192.168.2.4 hdp4
 ```
 ### 安装集群管理工具ansible
 ```
