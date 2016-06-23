@@ -91,7 +91,10 @@ setenforce 0
 ```
 ### 同步时区时间
 ```
-
+rsync -a /usr/share/zoneinfo/Asia/Tokyo /etc/localtime
+yum install ntp -y
+ntpdate 0.centos.pool.ntp.org
+service ntpd start
 ```
 ### 添加hosts文件
 ```
