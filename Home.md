@@ -118,6 +118,6 @@ yum install ansible -y
 ```
 ### 更新yum后重启动
 ```
-yum update
+yum update -y
 shutdown -r now
 ```
