@@ -121,18 +121,3 @@ yum install ansible -y
 yum update -y
 shutdown -r now
 ```
-
-# 系统配置管理
-## OS调优
-```
-/etc/ssh/ssh_config
-StrictHostKeyChecking no
-```
-```
-/etc/ssh/sshd_config 
-UseDNS no
-service sshd restart
-```
-```
-
-```
