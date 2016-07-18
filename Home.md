@@ -158,6 +158,8 @@ $ ./cloudera-manager-installer.bin
 
 安装结束后打开
 http://192.168.2.1:7180(hdp1的ip)
+接下去按照向导安装hadoop
+
 详细参考
 http://www.cloudera.com/documentation/enterprise/latest/topics/cm_ig_install_path_a.html#cmig_topic_6_5
 ```
