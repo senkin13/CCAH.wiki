@@ -111,6 +111,31 @@ service ntpd start
 192.168.2.3 hdp3
 192.168.2.4 hdp4
 ```
+### 免密码登录
+```
+把hdp1作为clouderamanager
+在hdp1执行
+ssh-keygen -t rsa(一直回车)
+把/root/.ssh/id_rsa.pub复制到hdp1,hdp2,hdp3,hdp4并且改名为authorized_keys，修改权限为600
+scp /root/.ssh/id_rsa.pub hdp1:/root/.ssh/authorized_keys
+chmod 600 /root/.ssh/authorized_keys
+scp /root/.ssh/id_rsa.pub hdp2:/root/.ssh/authorized_keys
+chmod 600 /root/.ssh/authorized_keys
+scp /root/.ssh/id_rsa.pub hdp3:/root/.ssh/authorized_keys
+chmod 600 /root/.ssh/authorized_keys
+scp /root/.ssh/id_rsa.pub hdp4:/root/.ssh/authorized_keys
+chmod 600 /root/.ssh/authorized_keys
+```
+### 无效化hugepage
+```
+echo never > /sys/kernel/mm/redhat_transparent_hugepage/enabled 
+echo never > /sys/kernel/mm/redhat_transparent_hugepage/defrag
+```
+### 修改swappiness
+```
+echo "vm.swappiness = 0" >> /etc/sysctl.conf
+sysctl -p
+```
 ### 安装集群管理工具ansible
 ```
 yum install epel-release -y
