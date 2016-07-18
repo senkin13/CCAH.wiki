@@ -26,6 +26,7 @@ Vagrant.configure(2) do |config|
     hdp1.vm.box = "centos6"
     hdp1.vm.hostname = "hdp1"
     hdp1.vm.network "private_network", ip: "192.168.2.1"
+    hdp1.vm.network :forwarded_port, host: 7180, guest: 7180
     config.vm.provider "virtualbox" do |vb|
       vb.memory = "3072"
       vb.cpus = "1"
@@ -155,6 +156,8 @@ $ chmod u+x cloudera-manager-installer.bin
 
 $ ./cloudera-manager-installer.bin
 
+安装结束后打开
+http://192.168.2.1:7180(hdp1的ip)
 详细参考
 http://www.cloudera.com/documentation/enterprise/latest/topics/cm_ig_install_path_a.html#cmig_topic_6_5
 ```
