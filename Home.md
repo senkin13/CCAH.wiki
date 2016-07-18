@@ -121,15 +121,15 @@ yum install ansible -y
 yum update -y
 shutdown -r now
 ```
-## 安装mysql
-```
-http://download.softagency.net/MySQL/Downloads/MySQL-5.5/MySQL-client-5.5.50-1.el6.i686.rpm
-http://download.softagency.net/MySQL/Downloads/MySQL-5.5/MySQL-devel-5.5.50-1.el6.x86_64.rpm
-http://download.softagency.net/MySQL/Downloads/MySQL-5.5/MySQL-server-5.5.50-1.el6.x86_64.rpm
-http://download.softagency.net/MySQL/Downloads/MySQL-5.5/MySQL-shared-5.5.50-1.el6.x86_64.rpm
-```
 
-## 安装jdk
+# 安装ClouderaManager
 ```
-http://www.oracle.com/technetwork/jp/java/javase/downloads/jdk7-downloads-1880260.html
+$ wget https://archive.cloudera.com/cm5/installer/latest/cloudera-manager-installer.bin
+
+$ chmod u+x cloudera-manager-installer.bin
+
+$ ./cloudera-manager-installer.bin
+
+详细参考
+http://www.cloudera.com/documentation/enterprise/latest/topics/cm_ig_install_path_a.html#cmig_topic_6_5
 ```
