@@ -163,3 +163,27 @@ http://192.168.2.1:7180(hdp1的ip)
 详细参考
 http://www.cloudera.com/documentation/enterprise/latest/topics/cm_ig_install_path_a.html#cmig_topic_6_5
 ```
+
+/etc/sysctl.d]# vi 80-hadoop.conf
+ 
+# Hadoop OS post instalation Kernel Tunning
+```
+vm.swappiness=0
+net.ipv4.tcp_retries2=2
+vm.overcommit_memory=1
+net.core.somaxconn=4096
+kernel.shmall=4294967296
+kernel.shmmax=68719476736
+kernel.sem="500 512000 64 2048"
+kernel.panic=1
+kernel.panic_on_oops=1
+kernel.softlockup_panic=1
+kernel.hung_task_panic=1
+net.core.netdev_max_backlog=4096
+net.core.rmem_max=8388608
+net.core.wmem_max=8388608
+net.ipv4.tcp_rmem="4096 87380 8388608"
+net.ipv4.tcp_wmem="4096 87380 8388608"
+net.ipv4.tcp_tw_reuse=1
+net.ipv4.tcp_tw_recycle=1
+```
